@@ -90,7 +90,8 @@
       iproute2
       iputils
       localPkgs.neovim
-      nixos-rebuild-ng
+      # nixos-rebuild-ng
+      nh
       tmux
     ];
   };
