@@ -7,9 +7,9 @@
       "owner": "QuadraHQ",
       "repo": "Quadra",
       "branch": "main",
-      "revision": "91f7badc5f3ec107208a2086de5f9cf38aeca796",
-      "url": "https://github.com/QuadraHQ/Quadra/archive/91f7badc5f3ec107208a2086de5f9cf38aeca796.tar.gz",
-      "hash": "sha256-KQSgZCflNIp2eb9nAbmhA9O9C95lW1q114/M8kx0svs="
+      "revision": "ad58b7710ab897f2663c1cbc974043ff65b3abe1",
+      "url": "https://github.com/QuadraHQ/Quadra/archive/ad58b7710ab897f2663c1cbc974043ff65b3abe1.tar.gz",
+      "hash": "sha256-CNAevRWfeikuQ5mc81t9iOc1zAZAkuMOKixXDjqDZow="
     },
     "finix": {
       "type": "Git",
@@ -35,19 +35,19 @@
       "type": "Git",
       "fetchType": "git",
       "branch": "main",
-      "revision": "28cec3017cc94842f919f8f294c8b7136216b79b",
+      "revision": "d18b69ac5007602089b91714c194ce77dab7d10a",
       "url": "https://github.com/feel-co/hjem",
-      "hash": "sha256-tttNqwFIXsClznNv3uEltACsfBm8xIDo9bPl+BHqYZc=",
-      "lastModified": 1794190356,
+      "hash": "sha256-1pa5tFqUKFkUtAap+wqET93Zvjc11lSN6EUeCXpk4yY=",
+      "lastModified": 1795817280,
       "submodules": false
     },
     "nixpkgs": {
       "type": "Tarball",
       "fetchType": "tarball",
       "origin": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst",
-      "revision": "d4f25a3e562008648d45bcf2d70bcc7422cad84e",
-      "url": "https://releases.nixos.org/nixos/unstable/nixos-26.11pre1117658.d4f25a3e5620/nixexprs.tar.zst?rev=d4f25a3e562008648d45bcf2d70bcc7422cad84e&lastModified=1794386569",
-      "hash": "sha256-W60urNAgQVS8bhNWH0bQsYoiagds8m38oTDUjEOM9FE="
+      "revision": "78cc855faf4382e44b781c23bf9f456b924ef0e2",
+      "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1131287.78cc855faf43/nixexprs.tar.zst?rev=78cc855faf4382e44b781c23bf9f456b924ef0e2&lastModified=1795761588",
+      "hash": "sha256-ezVcMHqgm9JpcUJTp2LqhdBJ52vlvU2Xkl9SobPzJFk="
     }
   }
 }
