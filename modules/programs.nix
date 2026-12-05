@@ -22,10 +22,7 @@
     })
     firefox
     obsidian
-    syncthing
     mpv
-    xournalpp
-    cmus
     vesktop
 
     heroic

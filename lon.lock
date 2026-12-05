@@ -15,10 +15,10 @@
       "type": "Git",
       "fetchType": "git",
       "branch": "main",
-      "revision": "72a38f1f0d911f5384df72031a8164aa67182edd",
+      "revision": "a9d95a15be0859e8336b6fb4e2c1ba8004fb79f4",
       "url": "https://github.com/aristosis/finixtosis.git",
-      "hash": "sha256-oSGXEXEEHZc2U4DmEI0xLW3wZvV67Q/9xOTrAbge1Bo=",
-      "lastModified": 1794564242,
+      "hash": "sha256-SdbPN6i3KoNyBCIVGFEAiG6tvXnpm0QEzbFEgzo3hy8=",
+      "lastModified": 1796490710,
       "submodules": false
     },
     "flake-compat": {
@@ -45,9 +45,9 @@
       "type": "Tarball",
       "fetchType": "tarball",
       "origin": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst",
-      "revision": "78cc855faf4382e44b781c23bf9f456b924ef0e2",
-      "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1131287.78cc855faf43/nixexprs.tar.zst?rev=78cc855faf4382e44b781c23bf9f456b924ef0e2&lastModified=1795761588",
-      "hash": "sha256-ezVcMHqgm9JpcUJTp2LqhdBJ52vlvU2Xkl9SobPzJFk="
+      "revision": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+      "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1133805.c555305170f8/nixexprs.tar.zst?rev=c555305170f8bdcc9d420912c04cdf3d6d61d08c&lastModified=1796087880",
+      "hash": "sha256-F5k2iGWFHyuGmoT591I+1h26ZbdInh3jETd62cCn8W4="
     }
   }
 }
