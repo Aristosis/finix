@@ -4,6 +4,7 @@
   pkgs,
   localPkgs,
   localModules,
+  lib,
   ...
 }:
 {
@@ -95,4 +96,8 @@
       tmux
     ];
   };
+
+  finit.tmpfiles.rules = lib.mkAfter [
+    "d /tmp 1777 root root -"
+  ];
 }
