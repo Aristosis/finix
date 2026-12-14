@@ -7,18 +7,18 @@
       "owner": "QuadraHQ",
       "repo": "Quadra",
       "branch": "main",
-      "revision": "ad58b7710ab897f2663c1cbc974043ff65b3abe1",
-      "url": "https://github.com/QuadraHQ/Quadra/archive/ad58b7710ab897f2663c1cbc974043ff65b3abe1.tar.gz",
-      "hash": "sha256-CNAevRWfeikuQ5mc81t9iOc1zAZAkuMOKixXDjqDZow="
+      "revision": "b115803366d7ddb9d1789d3cf80b883796d1230f",
+      "url": "https://github.com/QuadraHQ/Quadra/archive/b115803366d7ddb9d1789d3cf80b883796d1230f.tar.gz",
+      "hash": "sha256-IyXMxHwwAMEvF8u52WOJK9kOSshSNllzgdCT+gREEO8="
     },
     "finix": {
       "type": "Git",
       "fetchType": "git",
       "branch": "main",
-      "revision": "a9d95a15be0859e8336b6fb4e2c1ba8004fb79f4",
+      "revision": "0650c9446d55b36a52e762b05810ed3cf6938ff3",
       "url": "https://github.com/aristosis/finixtosis.git",
-      "hash": "sha256-SdbPN6i3KoNyBCIVGFEAiG6tvXnpm0QEzbFEgzo3hy8=",
-      "lastModified": 1796490710,
+      "hash": "sha256-h/PEMhHgOz+CFMgNR11efeOBIe0q74LYCN8V3KvQifs=",
+      "lastModified": 1796421206,
       "submodules": false
     },
     "flake-compat": {
@@ -35,19 +35,19 @@
       "type": "Git",
       "fetchType": "git",
       "branch": "main",
-      "revision": "d18b69ac5007602089b91714c194ce77dab7d10a",
+      "revision": "1b32026163d76a9a4c7825aaf0f1a350babb21d3",
       "url": "https://github.com/feel-co/hjem",
-      "hash": "sha256-1pa5tFqUKFkUtAap+wqET93Zvjc11lSN6EUeCXpk4yY=",
-      "lastModified": 1795817280,
+      "hash": "sha256-Mg1C5oy6BBuDm9rPtVSLp0MtwaAvqhRV6kK5SMXQ1MU=",
+      "lastModified": 1796609731,
       "submodules": false
     },
     "nixpkgs": {
       "type": "Tarball",
       "fetchType": "tarball",
       "origin": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst",
-      "revision": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
-      "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1133805.c555305170f8/nixexprs.tar.zst?rev=c555305170f8bdcc9d420912c04cdf3d6d61d08c&lastModified=1796087880",
-      "hash": "sha256-F5k2iGWFHyuGmoT591I+1h26ZbdInh3jETd62cCn8W4="
+      "revision": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
+      "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1139489.a349d4b3ce42/nixexprs.tar.zst?rev=a349d4b3ce421fa2a68b233bf13609665ebf0884&lastModified=1796840808",
+      "hash": "sha256-/BtPGTioJrhfoKmAmXocXl74Wx/yhWGm0HCiJ/Fvmmk="
     }
   }
 }
