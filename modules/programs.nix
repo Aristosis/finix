@@ -1,4 +1,4 @@
-{ quadra, pkgs, localPkgs, ... }:
+{ pkgs, localPkgs, ... }:
 {
   environment.systemPackages = with pkgs; [
     localPkgs.fzf-wrapped
@@ -26,7 +26,6 @@
     vesktop
 
     heroic
-    quadra.packages.${pkgs.stdenv.hostPlatform.system}.quadra
     prismlauncher
   ];
 }

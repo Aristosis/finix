@@ -1,16 +1,6 @@
 {
   "version": "1",
   "sources": {
-    "Quadra": {
-      "type": "GitHub",
-      "fetchType": "tarball",
-      "owner": "QuadraHQ",
-      "repo": "Quadra",
-      "branch": "main",
-      "revision": "b115803366d7ddb9d1789d3cf80b883796d1230f",
-      "url": "https://github.com/QuadraHQ/Quadra/archive/b115803366d7ddb9d1789d3cf80b883796d1230f.tar.gz",
-      "hash": "sha256-IyXMxHwwAMEvF8u52WOJK9kOSshSNllzgdCT+gREEO8="
-    },
     "finix": {
       "type": "Git",
       "fetchType": "git",
@@ -20,16 +10,6 @@
       "hash": "sha256-h/PEMhHgOz+CFMgNR11efeOBIe0q74LYCN8V3KvQifs=",
       "lastModified": 1796421206,
       "submodules": false
-    },
-    "flake-compat": {
-      "type": "GitHub",
-      "fetchType": "tarball",
-      "owner": "edolstra",
-      "repo": "flake-compat",
-      "branch": "master",
-      "revision": "5edf11c44bc78a0d334f6334cdaf7d60d732daab",
-      "url": "https://github.com/edolstra/flake-compat/archive/5edf11c44bc78a0d334f6334cdaf7d60d732daab.tar.gz",
-      "hash": "sha256-vNpUSpF5Nuw8xvDLj2KCwwksIbjua2LZCqhV1LNRDns="
     },
     "hjem": {
       "type": "Git",

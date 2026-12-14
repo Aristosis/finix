@@ -6,10 +6,8 @@ let
     flake.source = sources.nixpkgs;
   };
 
-  flake-compat = import sources.flake-compat;
   finix = import sources.finix;
   hjem = import sources.hjem { };
-  quadra = (flake-compat { src = sources.Quadra; }).defaultNix;
 
   localPkgs = import ./packages { inherit pkgs; };
   localModules = ./modules;
@@ -25,7 +23,6 @@ in
         localModules
         sources
         hjem
-        quadra
         ;
     };
     modules = [
