@@ -27,9 +27,19 @@
     (localModules + /programs.nix)
     (localModules + /zsh.nix)
     (localModules + /users.nix)
+    (localModules + /caddy.nix)
   ];
 
   services = {
+    caddy = {
+      enable = false;
+      config = ''
+hi.ari.sh {
+    tls internal
+    respond "Hello, World!" 200
+}
+      '';
+    };
     polkit.enable = true;
     openssh.enable = true;
     sysklogd.enable = true;
