@@ -1,10 +1,8 @@
 {
-  self,
   config,
   modules,
   localModules,
   pkgs,
-  lib,
   ...
 }:
 {
@@ -18,14 +16,13 @@
     getty # important
     dhcpcd
 
-    niri
     pipewire
     wireplumber
     rtkit
     ly
     gnome-keyring
 
-    (localModules + /niri.nix)
+    (localModules + /mango.nix)
     (localModules + /fonts.nix)
     (localModules + /programs.nix)
     (localModules + /zsh.nix)

@@ -1,26 +1,28 @@
 {
   pkgs,
   localPkgs,
+  modules,
   ...
 }:
 {
+  imports = with modules; [
+    niri
+  ];
+
   programs.niri.enable = true;
 
   environment.systemPackages =
     with pkgs;
     with localPkgs;
     [
-      fuzzel-character-picker
-      fuzzel
-      kitty
-      mako
-      waybar
-      swaybg
-      banana-cursor
-
       banana-cursor
       cliphist
+      fuzzel
+      fuzzel-character-picker
+      kitty
+      mako
       swaybg
+      waybar
       wl-clipboard
       xwayland-satellite
     ];

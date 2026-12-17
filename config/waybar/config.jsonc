@@ -3,10 +3,13 @@
     "position": "top",
     "layer": "top",
     "modules-left": [
-        "niri/workspaces"
+	"niri/workspaces",
+	"mango/layout",
+        "mango/workspaces"
     ],
     "modules-center": [
-        "niri/window"
+	"niri/window",
+        "mango/window"
     ],
     "modules-right": [
         "tray",
@@ -18,6 +21,11 @@
     ],
 
     "niri/window": {
+        "max-length": 40,
+        "icon": true,
+        "icon-size": 24
+    },
+    "mango/window": {
         "max-length": 40,
         "icon": true,
         "icon-size": 24
