@@ -13,18 +13,18 @@
 
   environment.systemPackages =
     with pkgs;
-    with localPkgs;
     [
       banana-cursor
       cliphist
       fuzzel
-      fuzzel-character-picker
+      localPkgs.fuzzel-character-picker
       kitty
       mako
       swaybg
       waybar
       wl-clipboard
       xwayland-satellite
+      satty
     ];
 
   environment.etc."xdg/xdg-desktop-portal/niri-portals.conf".text = ''
