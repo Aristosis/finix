@@ -22,7 +22,7 @@
     ly
     gnome-keyring
 
-    (localModules + /mango.nix)
+    (localModules + /niri.nix)
     (localModules + /fonts.nix)
     (localModules + /programs.nix)
     (localModules + /zsh.nix)
