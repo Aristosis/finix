@@ -23,6 +23,9 @@
       swaybg
       waybar
       wl-clipboard
+      grim
+      slurp
+      satty
     ];
 
   xdg = {
