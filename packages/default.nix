@@ -13,4 +13,5 @@ rec {
   waybar-wrapped = pkgs.callPackage ./waybar { inherit pkgs; };
   zsh-wrapped = pkgs.callPackage ./zsh { };
   neovim = pkgs.callPackage ./neovim.nix { };
+  niri-ss-with-markup = pkgs.callPackage ./niri-ss-with-markup { };
 }
