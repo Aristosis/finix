@@ -7,7 +7,7 @@
   fonts =
     with pkgs;
     let
-      monospace = pkgs.iosevka;
+      monospace = pkgs.iosevka-bin;
       sansSerif = pkgs.inter;
     in
     {

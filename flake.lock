@@ -2,11 +2,11 @@
   "nodes": {
     "finix": {
       "locked": {
-        "lastModified": 1796421206,
-        "narHash": "sha256-h/PEMhHgOz+CFMgNR11efeOBIe0q74LYCN8V3KvQifs=",
+        "lastModified": 1798072049,
+        "narHash": "sha256-SWAEyiBcq9vVIIKxnaeq23O48yaepXWcyGEOeOHs9l4=",
         "owner": "aristosis",
         "repo": "finixtosis",
-        "rev": "0650c9446d55b36a52e762b05810ed3cf6938ff3",
+        "rev": "d5349d0881f113fdcd71fff3b12e5ee4351a7b41",
         "type": "github"
       },
       "original": {

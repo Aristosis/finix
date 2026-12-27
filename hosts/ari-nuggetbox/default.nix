@@ -21,6 +21,7 @@
     rtkit
     ly
     gnome-keyring
+    eudev
 
     (localModules + /niri.nix)
     (localModules + /fonts.nix)
@@ -33,7 +34,7 @@
     polkit.enable = true;
     openssh.enable = true;
     sysklogd.enable = true;
-    udev.enable = true;
+    eudev.enable = true;
     dhcpcd.enable = true;
     getty.enable = true;
     dbus.enable = true;
