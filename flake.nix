@@ -26,6 +26,15 @@
   {
     formatter.${system} = pkgs.nixfmt-tree;
 
+    devShells.${system}.default = pkgs.mkShell {
+      packages = with pkgs; [
+        statix
+        nixfmt
+        nixfmt-tree
+        nixd
+      ];
+    };
+
     nixosConfigurations = {
       ari-nuggetbox = inputs.finix.lib.finixSystem {
         inherit (pkgs) lib;
@@ -34,7 +43,6 @@
           localPkgs
           localModules
           hjem
-          self
           ;
           sources = inputs; # im lazy
         };
