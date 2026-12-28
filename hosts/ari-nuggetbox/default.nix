@@ -30,7 +30,10 @@
   ];
 
   services = {
-    polkit.enable = true;
+    polkit = {
+      enable = true;
+      enablePkexecWrapper = true;
+    };
     openssh.enable = true;
     sysklogd.enable = true;
     udev.enable = true;

@@ -25,6 +25,7 @@
       wl-clipboard
       xwayland-satellite
       satty
+      kdePackages.polkit-kde-agent-1
       localPkgs.niri-ss-with-markup
     ];
 

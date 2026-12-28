@@ -1,11 +1,19 @@
 {
   config,
-  lib,
   pkgs,
-  modulesPath,
   ...
 }:
 {
+
+  providers.devices.udev.packages = [
+    (pkgs.writeTextDir
+    "etc/udev/rules.d/50-urx-hub.rules"
+    ''
+      # URX Core65 Wired
+      KERNEL=="hidraw*", SUBSYSTEM=="hidraw", ATTRS{idVendor}=="36b0", ATTRS{idProduct}=="3131", MODE:="0660", TAG+="uaccess"
+    '')
+  ];
+
   boot = {
     extraModulePackages = [ ];
     initrd = {
