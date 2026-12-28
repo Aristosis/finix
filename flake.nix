@@ -24,6 +24,7 @@
     };
   in
   {
+    packages.${system} = localPkgs;
     formatter.${system} = pkgs.nixfmt-tree;
 
     devShells.${system}.default = pkgs.mkShell {

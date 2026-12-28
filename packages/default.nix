@@ -13,4 +13,5 @@ rec {
   waybar-wrapped = pkgs.callPackage ./waybar { inherit pkgs; };
   zsh-wrapped = pkgs.callPackage ./zsh { };
   neovim = pkgs.callPackage ./neovim.nix { };
+  gcr-ssh-agent = pkgs.callPackage ./gcr-ssh-agent.nix { };
 }
