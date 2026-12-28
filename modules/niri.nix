@@ -25,7 +25,6 @@
       wl-clipboard
       xwayland-satellite
       satty
-      localPkgs.niri-ss-with-markup
     ];
 
   environment.etc."xdg/xdg-desktop-portal/niri-portals.conf".text = ''
