@@ -1,15 +1,14 @@
 {
-  self,
   lib,
   hjem,
   ...
 }:
 let
-  configDirPath = "${self}/config";
+  configDirPath = ../config;
   scanConfigDir =
     lib.mapAttrs
       (name: _: {
-        source = "${configDirPath}/${name}";
+        source = configDirPath + "/${name}";
       })
       (
         lib.filterAttrs (name: type: type == "directory" && builtins.substring 0 1 name != "_") (

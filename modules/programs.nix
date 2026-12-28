@@ -13,7 +13,6 @@
     curl
 
     # nix cli
-    nix-du
     nix-diff
     nix-tree
 
