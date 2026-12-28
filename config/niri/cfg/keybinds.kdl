@@ -1,8 +1,8 @@
 screenshot-path "~/media/hdd/pictures/screenshots/"
 
 binds {
-  PRINT                                                                                  { spawn-sh "niri-ss-with-markup region"; }
-  SHIFT+PRINT                                                                            { spawn-sh "niri-ss-with-markup screen"; }
+  PRINT                                                                                  { screenshot; }
+  SHIFT+PRINT                                                                            { screenshot-screen; }
   MOD+SHIFT+ESCAPE repeat=false                                                          { show-hotkey-overlay; }
   MOD+SHIFT+Q      repeat=false                                                          { close-window; }
   MOD+SHIFT+RETURN repeat=false hotkey-overlay-title="Terminal"                          { spawn-sh "kitty -1"; }

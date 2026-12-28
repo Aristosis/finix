@@ -24,7 +24,6 @@
       waybar
       wl-clipboard
       xwayland-satellite
-      satty
     ];
 
   environment.etc."xdg/xdg-desktop-portal/niri-portals.conf".text = ''
