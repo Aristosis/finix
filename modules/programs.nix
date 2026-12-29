@@ -5,8 +5,8 @@
     ripgrep
     fd
     zoxide
-    direnv
     btop
+    direnv
     nix-direnv
     p7zip
     gnutar
@@ -16,14 +16,11 @@
     nix-diff
     nix-tree
 
-    (obs-studio.override {
-      cudaSupport = true;
-    })
+    obs-studio
     firefox
     obsidian
     mpv
     vesktop
-
     heroic
     prismlauncher
   ];
